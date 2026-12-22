@@ -1,0 +1,61 @@
+CENTRAL DE FERRAMENTAS | GERDAU - LEIAME
+Versão 11.8 (21/12/2026)
+Desenvolvido por Anderson Anacleto
+
+1. O QUE É
+Central em um único arquivo HTML que reúne ferramentas de apoio a materiais,
+chamados e anotações. O arquivo é Central_de_Ferramentas_Gerdau.html.
+
+2. COMO ABRIR
+- Guarde o arquivo em uma pasta fixa (por exemplo, a pasta Central).
+- Se a pasta estiver no OneDrive, marque "Sempre manter neste dispositivo".
+- Dê dois cliques no arquivo. Use sempre o mesmo navegador e o mesmo perfil.
+- Para usar em janela separada, clique em "Abrir em janela", no topo.
+  Se o navegador bloquear, permita pop-ups e tente de novo.
+
+3. MÓDULOS
+- Início: ponto de partida da Central.
+- Consulta de Bancos: pesquisa por COMPE, nome da instituição ou SSG, com edição.
+- Gerador de Coleta: monta o texto a partir de fornecedor, data, destino e material.
+- Gerador de NFA: monta o texto da solicitação de Nota de Apanha e salva o rascunho.
+- Consulta de Materiais: pesquisa por código SAP, descrição ou sigla e copia os dados.
+- Chamados com NFs: reúne fornecedor e notas fiscais e gera a planilha Excel.
+- Bloco de Notas: mural de notas adesivas (ver item 4).
+- Calculadora: flutuante e arrastável, com operações básicas e porcentagem.
+- Configurações: aparência, navegação, backup, diagnóstico e histórico de versões.
+Cada ferramenta com botão "Ajuda" traz o passo a passo.
+
+4. BLOCO DE NOTAS
+- Nova nota: botão "Nova nota", Ctrl+Enter ou Ctrl+Alt+N.
+- Formatação: negrito (Ctrl+B), itálico (Ctrl+I), sublinhado (Ctrl+U) e cores.
+- Flutuar: mantém a nota visível em todos os módulos. Máximo de 4.
+  Clique de novo em Flutuar para devolvê-la ao mural.
+- Fixar: marca a nota; na nota flutuante, trava a posição.
+- Minimizar: envia a nota para o dock. Arraste uma sobre outra para agrupar.
+- Excluir: move a nota para a Lixeira, de onde pode ser restaurada.
+- Buscar: Ctrl+F. Salvar: automático, ou Ctrl+S.
+
+5. DADOS E BACKUP
+Os dados ficam salvos no navegador, e não dentro do arquivo HTML. Limpar os dados
+do navegador, trocar de perfil ou de computador pode fazer com que não apareçam.
+- Central: Configurações > Dados e backup > Backup conjunto (JSON).
+- Notas: Bloco de Notas > Dados > Backup.
+- Restaurar: use Importar. A importação de notas substitui as notas atuais.
+Faça backup antes de atualizar a Central e guarde os arquivos em local seguro,
+pois podem conter dados internos.
+
+6. COMO ATUALIZAR
+Faça o backup, substitua o arquivo HTML antigo pelo novo, mantendo o mesmo nome
+e a mesma pasta, e confira a versão no rodapé do menu.
+
+7. PROBLEMAS COMUNS
+- Versão antiga no rodapé: verifique se o novo arquivo não ficou com "(1)" no nome.
+- Notas sumiram: confira navegador e perfil; se preciso, importe o backup.
+- Conferir o funcionamento: Configurações > Executar diagnóstico da Central.
+
+8. HISTÓRICO RECENTE
+11.8 - Correção da verificação de versão no diagnóstico.
+11.7 - Ajuda do Bloco de Notas atualizada.
+11.6 - Botão "Abrir em janela".
+11.5 - Até 4 notas flutuantes.
+11.4 - Calculadora flutuante.
